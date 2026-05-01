@@ -1,0 +1,189 @@
+.container {
+    min-height: 100dvh;
+    background-color: #0a0a0a;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    padding-top: 80px; /* Navbar buffer */
+}
+
+.wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 5%;
+}
+
+.headerTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #ff5540;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.headerSubtitle {
+    color: #666;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #111;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    flex-direction: column;
+}
+.card:hover { border-color: #ff5540; transform: translateY(-5px); }
+
+.cardImage {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.cardBody {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.programTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 0 0 10px 0;
+}
+.programTag {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.resumeBtn {
+    margin-top: auto;
+    width: 100%;
+    background: #1a1a1a;
+    border: 1px solid #ff5540;
+    color: #ff5540;
+    padding: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: 0.2s;
+}
+.resumeBtn:hover {
+    background: #ff5540;
+    color: #000;
+}
+
+/* ── ALERT SECTION ── */
+.alertSection {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+/* ── REJECTION BANNER ── */
+.rejectionBanner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255, 68, 68, 0.06);
+    border: 1px solid rgba(255, 68, 68, 0.25);
+    border-left: 4px solid #ff4444;
+    padding: 24px 28px;
+    border-radius: 4px;
+}
+
+.rejectionIcon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.rejectionContent {
+    flex: 1;
+}
+
+.rejectionTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    color: #ff4444;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.rejectionText {
+    font-size: 0.9rem;
+    color: #999;
+    line-height: 1.6;
+}
+
+.rejectionText strong {
+    color: #e2e2e2;
+}
+
+.retryBtn {
+    flex-shrink: 0;
+    background: transparent;
+    border: 1px solid #ff4444;
+    color: #ff4444;
+    padding: 12px 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.retryBtn:hover {
+    background: #ff4444;
+    color: #fff;
+}
+
+/* ── PENDING BANNER ── */
+.pendingBanner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255, 189, 0, 0.05);
+    border: 1px solid rgba(255, 189, 0, 0.2);
+    border-left: 4px solid #ffbd00;
+    padding: 24px 28px;
+    border-radius: 4px;
+}
+
+.pendingIcon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.pendingTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    color: #ffbd00;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}

@@ -1,0 +1,612 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@200;300;400;500;600;700&display=swap');
+
+:root {
+    --accent: #ff5540;
+    --accent-dark: #cc3311;
+    --bg-black: #000000;
+    --bg-dark: #080808;
+    --bg-gray: #111111;
+    --text-white: #ffffff;
+    --text-gray: #888888;
+    --glass: rgba(15, 15, 15, 0.85);
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+.homeContainer {
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ── HERO SECTION ── */
+.heroSection {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0 5%;
+    text-align: center;
+}
+
+.heroBackground {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.heroImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+    filter: grayscale(100%) contrast(120%);
+}
+
+.heroOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, transparent 0%, var(--bg-black) 90%);
+    z-index: 2;
+}
+
+.heroContent {
+    position: relative;
+    z-index: 3;
+    max-width: 1000px;
+}
+
+.heroBadge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--accent-glow);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.heroHeadline {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 700;
+    line-height: 0.95;
+    margin-bottom: 30px;
+    letter-spacing: -0.04em;
+}
+
+.heroHeadline span {
+    color: var(--accent);
+}
+
+.heroSubtext {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    max-width: 600px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+}
+
+.ctaGroup {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.primaryButton {
+    background-color: var(--accent);
+    color: white;
+    padding: 20px 40px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 1px solid var(--accent);
+}
+
+.primaryButton:hover {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+.secondaryButton {
+    background-color: transparent;
+    color: white;
+    padding: 20px 40px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.secondaryButton:hover {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+/* ── FEATURE SECTIONS ── */
+.sectionPadding {
+    padding: 120px 8%;
+}
+
+.sectionLabel {
+    color: var(--accent);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.sectionTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+    letter-spacing: -0.02em;
+}
+
+.trainingGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.featureCard {
+    background: var(--bg-dark);
+    border: 1px solid var(--border);
+    padding: 50px 40px;
+    transition: 0.3s;
+}
+
+.featureCard:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.cardIcon {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.cardTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.cardText {
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+/* ── AI HIGHLIGHT ── */
+.aiSection {
+    background-color: var(--bg-dark);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.aiImageContainer {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.aiImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+
+.aiImageContainer:hover .aiImage {
+    filter: grayscale(0);
+}
+
+.aiHighlight {
+    color: var(--accent);
+    font-weight: 900;
+}
+
+/* ── TRANSFORMATIONS ── */
+.transformationGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.transformCard {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.transformImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+
+.transformCard:hover .transformImg {
+    filter: grayscale(0) scale(1.05);
+}
+
+.transformLabel {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: var(--accent);
+    color: white;
+    padding: 5px 12px;
+    font-size: 0.7rem;
+    font-weight: 900;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* ── TESTIMONIALS ── */
+.testimonialsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.testimonialCard {
+    padding: 40px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.testimonialText {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 30px;
+    color: var(--text-white);
+}
+
+.testimonialUser {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.userName {
+    font-weight: 700;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.stars {
+    color: #ffbd00;
+}
+
+/* ── LOADING STATE ── */
+.loadingState {
+    color: var(--text-gray);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* ── DYNAMIC PROGRAM CARDS GRID ── */
+.programGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.programCard {
+    background: var(--bg-dark);
+    border: 1px solid var(--border);
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.programCard:hover {
+    border-color: var(--accent);
+    transform: translateY(-6px);
+}
+
+.tierBadge {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    align-self: flex-start;
+}
+
+.programTitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.programSubtitle {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.priceTag {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.priceCurrency {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-gray);
+}
+
+.priceAmount {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--text-white);
+    line-height: 1;
+}
+
+.pricePeriod {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+.featureList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-grow: 1;
+}
+
+.featureItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    line-height: 1.5;
+}
+
+.featureTick {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* ── ENROLL BUTTON ── */
+.enrollButton {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 14px 28px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enrollButton:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* ── APPLY / INTAKE FORM SECTION ── */
+.applySection {
+    background-color: var(--bg-black);
+    border-top: 1px solid var(--border);
+}
+
+.applyFormWrapper {
+    max-width: 760px;
+}
+
+.applyForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.fieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fieldLabel {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--text-gray);
+    text-transform: uppercase;
+}
+
+.fieldInput {
+    background: var(--bg-dark);
+    border: 1px solid var(--border);
+    color: var(--text-white);
+    padding: 18px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.fieldInput:focus {
+    border-color: var(--accent);
+}
+
+.fieldInput::placeholder {
+    color: #333;
+}
+
+.fieldTextarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.fieldError {
+    border-color: #ff4444 !important;
+}
+
+.errorMsg {
+    font-size: 0.78rem;
+    color: #ff4444;
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.submitButton {
+    background: var(--accent);
+    border: none;
+    color: white;
+    padding: 22px 50px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: flex-start;
+}
+
+.submitButton:hover {
+    background: white;
+    color: black;
+}
+
+.successBanner {
+    background: rgba(0, 200, 100, 0.08);
+    border: 1px solid rgba(0, 200, 100, 0.3);
+    color: #00c864;
+    padding: 18px 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.errorBanner {
+    background: rgba(255, 68, 68, 0.08);
+    border: 1px solid rgba(255, 68, 68, 0.3);
+    color: #ff4444;
+    padding: 18px 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+/* ── FOOTER ── */
+.footer {
+    border-top: 1px solid var(--border);
+    padding: 80px 8% 40px;
+}
+
+.footerGrid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.footerLogo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.footerLogo span {
+    color: var(--accent);
+}
+
+.footerBottom {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-gray);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    padding-top: 40px;
+}
+
+@media (max-width: 1024px) {
+    .aiSection {
+        grid-template-columns: 1fr;
+    }
+    .transformationGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .sectionTitle {
+        font-size: 2.5rem;
+    }
+    .ctaGroup {
+        flex-direction: column;
+    }
+    .transformationGrid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,243 @@
+.chef-hub-container {
+    padding: 40px;
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+
+.chef-hub-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.chef-hub-header h1 {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ff5540;
+    margin: 0;
+}
+
+.chef-tabs {
+    display: flex;
+    gap: 15px;
+}
+
+.chef-tabs button {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.chef-tabs button.active {
+    background: #ff5540;
+    border-color: #ff5540;
+}
+
+.chef-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+}
+
+.chef-form-section, .chef-table-section {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.chef-table-section.full-width {
+    grid-column: 1 / -1;
+}
+
+.global-settings-card {
+    background: rgba(255, 85, 64, 0.05);
+    border: 1px solid rgba(255, 85, 64, 0.2);
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.settings-form {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.settings-form label {
+    font-weight: bold;
+    color: #ff5540;
+}
+
+.settings-form input {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 12px;
+    font-family: 'Inter', sans-serif;
+    border-radius: 4px;
+    width: 150px;
+}
+
+.settings-form button {
+    background: #ff5540;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 4px;
+}
+
+.settings-form button:hover {
+    background: #ff3b20;
+}
+
+.settings-form button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+h2 {
+    font-size: 16px;
+    color: #888;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.chef-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chef-form input, .chef-form textarea {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 12px;
+    font-family: 'Inter', sans-serif;
+    border-radius: 4px;
+}
+
+.macros-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.chef-form button {
+    background: #ff5540;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.chef-form button:hover {
+    background: #ff3b20;
+}
+
+.chef-form button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modern-table th {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #888;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.modern-table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+}
+
+.table-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.del-btn {
+    background: transparent;
+    border: 1px solid #ff5540;
+    color: #ff5540;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+
+.del-btn:hover {
+    background: #ff5540;
+    color: #fff;
+}
+
+.view-receipt-btn {
+    color: #00bcd4;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.view-receipt-btn:hover {
+    text-decoration: underline;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status-badge.pending { background: #ff9800; color: #000; }
+.status-badge.approved { background: #4caf50; color: #fff; }
+.status-badge.rejected { background: #f44336; color: #fff; }
+
+.action-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.approve-btn, .reject-btn {
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.approve-btn { background: #4caf50; color: #fff; }
+.reject-btn { background: #f44336; color: #fff; }
